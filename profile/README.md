@@ -19,7 +19,7 @@ At BonJourno Labs, we build tools that help creators, freelancers, and businesse
 
 ## Get in Touch
 
-• Website: bonjourno.com 
+• Website: https://bonjourno.com 
 
 • Get the App on Android: https://play.google.com/store/apps/details?id=com.fanbase.bonjourno&hl=en
 
