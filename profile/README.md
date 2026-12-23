@@ -12,7 +12,7 @@ At BonJourno Labs, we build tools that help creators, freelancers, and businesse
 
 • Book Me Capabilities: Get hired for gigs like song features, UGC ads, and fan videochats.
 
-• Secure Chat: Communicate directly and safely with your clients and community.
+• Secure Chat: Communicate directly and safely with your clients and community like Telegram.
 
 • One-Click Publishing: Draft updates, publish news, and cross-post to all your social channels simultaneously.
 
