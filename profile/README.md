@@ -1,12 +1,4 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
-
-# BonJourno Labs
-
-Welcome to BonJourno Labs!
+## Welcome to BonJourno Labs!
 
 The link-in-bio and AI booking agent that gets you paid.
 At BonJourno Labs, we build tools that help creators, freelancers, and businesses turn audience engagement into revenue. From automated bookings to unified social publishing, we streamline how you connect with your audience and manage your brand online.
@@ -29,7 +21,15 @@ Get in Touch
 • Support & Inquiries: support@bonjourno.com
 
 
-BonJourno- your favorite social media star's favorite social media.
+BonJourno- your favorite social media star's favorite social media. 👋
+
+<!--
+
+**Here are some ideas to get you started:**
+
+# BonJourno Labs
+
+
 
 🙋‍♀️ A short introduction - what is your organization all about?
 🌈 Contribution guidelines - how can the community get involved?
