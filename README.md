@@ -15,8 +15,12 @@ What We Build
 Get in Touch
 
 • Website: bonjourno.com
+
 • Get the App on Android: https://play.google.com/store/apps/details?id=com.fanbase.bonjourno&hl=en
+
 • Get the App on iOS: https://apps.apple.com/us/app/bonjourno-creator-platform/id6790436254
+
 • Support & Inquiries: support@bonjourno.com
+
 
 BonJourno- your favorite social media star's favorite social media. 
