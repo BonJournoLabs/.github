@@ -7,8 +7,11 @@ At BonJourno Labs, we build tools that help creators, freelancers, and businesse
 ## What We Build
 
 • Smart Link-in-Bio: A centralized hub designed to convert clicks into bookings and sales.
+
 • AI Booking Agent: Automate scheduling, inquiries, and client onboarding without the back-and-forth.
+
 • Secure Chat: Communicate directly and safely with your clients and community.
+
 • One-Click Publishing: Draft updates, publish news, and cross-post to all your social channels simultaneously.
 
 
