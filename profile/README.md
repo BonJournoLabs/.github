@@ -10,6 +10,8 @@ At BonJourno Labs, we build tools that help creators, freelancers, and businesse
 
 • AI Booking Agent: Automate scheduling, inquiries, and client onboarding without the back-and-forth.
 
+• Book Me Capabilities: Get hired for gigs like song features, UGC ads, and fan videochats.
+
 • Secure Chat: Communicate directly and safely with your clients and community.
 
 • One-Click Publishing: Draft updates, publish news, and cross-post to all your social channels simultaneously.
