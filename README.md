@@ -1,7 +1,6 @@
-# .github
-BonJourno Labs GitHub Profile README
+# BonJourno Labs
 
-Welcome to BonJourno Labs
+Welcome to BonJourno Labs!
 
 The link-in-bio and AI booking agent that gets you paid.
 At BonJourno Labs, we build tools that help creators, freelancers, and businesses turn audience engagement into revenue. From automated bookings to unified social publishing, we streamline how you connect with your audience and manage your brand online.
